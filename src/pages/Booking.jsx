@@ -45,14 +45,50 @@ function Booking() {
   const advance = totalFare * 0.30;
   const balance = totalFare * 0.70;
 
- const handleSubmit = (event) => {
+ 
+const handleSubmit = async (event) => {
   event.preventDefault();
 
   const reference = `RZ-${Date.now().toString().slice(-8)}`;
 
-  setBookingReference(reference);
-  setSubmitted(true);
+  try {
+    const response = await fetch("http://localhost:5000/api/bookings", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+      },
+      body: JSON.stringify({
+        name,
+        phone,
+        carId: car.id,
+        carName: car.name,
+        bookingType,
+        pickup,
+        drop,
+        date,
+        time,
+        distance,
+        days,
+        totalFare,
+        advance,
+        balance,
+      }),
+    });
+
+    const result = await response.json();
+
+    if (!response.ok) {
+      throw new Error(result.message || "Unable to save booking.");
+    }
+
+    setBookingReference(reference);
+    setSubmitted(true);
+  } catch (error) {
+    console.error("Booking submission error:", error);
+    alert(error.message || "Could not connect to the RideZo server.");
+  }
 };
+
 
 if (submitted && !paymentCompleted) {
   return (

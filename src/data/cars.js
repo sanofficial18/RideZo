@@ -8,8 +8,9 @@ export const cars = [
     driverPrice: 11,
     selfDrivePrice: 1199,
     featured: false,
-    image: "https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=900&q=85",
+    image: "https://cdn-s3.autocarindia.com/legacy/cdni/mmv_images/colors/20250617123626_Maruti_Suzuki-WagonR_Solid_White[1].jpg?w=728&q=75&fm=auto",
   },
+
   {
     id: 2,
     name: "Maruti Suzuki Swift",
@@ -18,7 +19,7 @@ export const cars = [
     driverPrice: 12,
     selfDrivePrice: 1399,
     featured: true,
-    image: "https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=900&q=85",
+    image: "https://stimg.cardekho.com/images/carexteriorimages/630x420/Maruti/Swift/9226/1755777061785/front-left-side-47.jpg?tr=w-664",
   },
   {
     id: 3,
@@ -28,7 +29,7 @@ export const cars = [
     driverPrice: 12,
     selfDrivePrice: 1299,
     featured: false,
-    image: "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=900&q=85",
+    image: "https://imgd-ct.aeplcdn.com/664x374/n/cw/ec/219992/next-gen-tiago-right-front-three-quarter-2.png?isig=0&q=80",
   },
   {
     id: 4,
@@ -38,7 +39,7 @@ export const cars = [
     driverPrice: 12,
     selfDrivePrice: 1399,
     featured: false,
-    image: "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=900&q=85",
+    image: "https://asset.carwyapar.com/Car%20Images/Hyundai/i10%20Nios/i10%20Nios%201.webp",
   },
   {
     id: 5,
@@ -48,7 +49,7 @@ export const cars = [
     driverPrice: 13,
     selfDrivePrice: 1599,
     featured: false,
-    image: "https://images.unsplash.com/photo-1542362567-b07e54358753?auto=format&fit=crop&w=900&q=85",
+    image: "https://imgd.aeplcdn.com/272x153/n/cw/ec/221126/baleno-exterior-right-front-three-quarter-59.png?isig=0&q=80",
   },
   {
     id: 6,
@@ -58,7 +59,7 @@ export const cars = [
     driverPrice: 13,
     selfDrivePrice: 1499,
     featured: true,
-    image: "https://images.unsplash.com/photo-1550355291-bbee04a92027?auto=format&fit=crop&w=900&q=85",
+    image: "https://imgd.aeplcdn.com/664x374/n/cqtvk9b_1794595.jpg?q=80",
   },
   {
     id: 7,
@@ -68,7 +69,7 @@ export const cars = [
     driverPrice: 13,
     selfDrivePrice: 1499,
     featured: false,
-    image: "https://images.unsplash.com/photo-1551830820-330a71b99659?auto=format&fit=crop&w=900&q=85",
+    image: "https://imgd-ct.aeplcdn.com/1056x660/n/cw/ec/139133/aura-exterior-right-front-three-quarter-9.png?isig=0&q=80",
   },
   {
     id: 8,
@@ -78,7 +79,7 @@ export const cars = [
     driverPrice: 16,
     selfDrivePrice: 2499,
     featured: false,
-    image: "https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=900&q=85",
+    image: "https://imgd-ct.aeplcdn.com/664x415/n/cw/ec/219846/city-exterior-right-front-three-quarter-140.png?isig=0&q=80",
   },
   {
     id: 9,
@@ -88,7 +89,7 @@ export const cars = [
     driverPrice: 15,
     selfDrivePrice: 1999,
     featured: false,
-    image: "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=900&q=85",
+    image: "https://stimg.cardekho.com/images/decision-gallery/tata-nexon/1795420351394/01-top01-front-three-quarter-view.jpg?tr=w-664",
   },
   {
     id: 10,
@@ -98,7 +99,7 @@ export const cars = [
     driverPrice: 17,
     selfDrivePrice: 2499,
     featured: true,
-    image: "https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=900&q=85",
+    image: "https://static-cdn.cars24.com/prod/new-car-cms/Hyundai/Creta-2024/2024/04/01/b1bc57c1-659d-4010-a8bc-5e709af7bc55-Hyundai_Creta-2024_Atlas-White.png?w=725&dpr=2&optimize=low&format=auto&quality=50",
   },
   {
     id: 11,
@@ -108,7 +109,7 @@ export const cars = [
     driverPrice: 18,
     selfDrivePrice: 2699,
     featured: false,
-    image: "https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=900&q=85",
+    image: "https://static-cdn.team-bhp.com/prod/new-car-cms/Land-Rover/2024/04/02/b14196c2-0ff4-4953-9855-90b34e689d0a-97bffe9b-709b-404a-a484-fb19954574e8-Land-Rover_Range-Rover-Evoque_Feature-Image.png",
   },
   {
     id: 12,
@@ -118,7 +119,7 @@ export const cars = [
     driverPrice: 17,
     selfDrivePrice: 2299,
     featured: true,
-    image: "https://images.unsplash.com/photo-1566933293069-b55c7f326dd4?auto=format&fit=crop&w=900&q=85",
+    image: "https://imgd.aeplcdn.com/642x361/n/cw/ec/181539/maruti-suzuki-ertiga-left-front-three-quarter0.jpeg?isig=0&q=80",
   },
   {
     id: 13,
@@ -128,7 +129,7 @@ export const cars = [
     driverPrice: 19,
     selfDrivePrice: 2799,
     featured: false,
-    image: "https://images.unsplash.com/photo-1542362567-b07e54358753?auto=format&fit=crop&w=900&q=85",
+    image: "https://imgd-ct.aeplcdn.com/664x415/n/cw/ec/174325/carens-exterior-right-front-three-quarter-9.png?isig=0&q=80",
   },
   {
     id: 14,
@@ -138,7 +139,7 @@ export const cars = [
     driverPrice: 22,
     selfDrivePrice: 3499,
     featured: true,
-    image: "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=900&q=85",
+    image: "https://cdn-s3.autocarindia.com/Toyota/innova-crysta/New_Innova_Crysta.png?w=728&q=75&fm=auto",
   },
   {
     id: 15,
@@ -148,6 +149,6 @@ export const cars = [
     driverPrice: 30,
     selfDrivePrice: 5999,
     featured: true,
-    image: "https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=900&q=85",
+    image: "https://asset.autocarindia.com/static/car-images/toyota/fortuner/toyota-fortuner-front-right-three-quarter.jpg?w=728&q=75&fm=auto",
   },
 ];

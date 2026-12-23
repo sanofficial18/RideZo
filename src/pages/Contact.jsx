@@ -11,10 +11,61 @@ import {
 
 function Contact() {
   const [submitted, setSubmitted] = useState(false);
+  const [loading, setLoading] = useState(false);
+  const [error, setError] = useState("");
 
-  const handleSubmit = (event) => {
+  const [formData, setFormData] = useState({
+    name: "",
+    email: "",
+    phone: "",
+    subject: "",
+    message: "",
+  });
+
+  const handleChange = (event) => {
+    const { name, value } = event.target;
+
+    setFormData((previous) => ({
+      ...previous,
+      [name]: value,
+    }));
+  };
+
+  const handleSubmit = async (event) => {
     event.preventDefault();
-    setSubmitted(true);
+
+    setLoading(true);
+    setError("");
+
+    try {
+      const response = await fetch(
+        "http://localhost:5000/api/contact",
+        {
+          method: "POST",
+          headers: {
+            "Content-Type": "application/json",
+          },
+          body: JSON.stringify(formData),
+        }
+      );
+
+      const result = await response.json();
+
+      if (!response.ok) {
+        throw new Error(result.message || "Unable to submit enquiry.");
+      }
+
+      setSubmitted(true);
+    } catch (err) {
+      console.error("Contact form error:", err);
+      setError(
+        err.message === "Failed to fetch"
+          ? "Cannot connect to the RideZo server. Please try again."
+          : err.message
+      );
+    } finally {
+      setLoading(false);
+    }
   };
 
   return (
@@ -89,14 +140,26 @@ function Contact() {
             {submitted ? (
               <div className="contact-success">
                 <div className="success-icon">✓</div>
+
                 <h2>Thank You!</h2>
+
                 <p>
-                  Your enquiry has been prepared in this demo.
-                  It has not been sent to RideZo.
+                  Your enquiry has been successfully saved.
+                  The RideZo team can review it in the database.
                 </p>
+
                 <button
                   className="contact-submit"
-                  onClick={() => setSubmitted(false)}
+                  onClick={() => {
+                    setSubmitted(false);
+                    setFormData({
+                      name: "",
+                      email: "",
+                      phone: "",
+                      subject: "",
+                      message: "",
+                    });
+                  }}
                 >
                   Submit Another Enquiry
                 </button>
@@ -111,6 +174,9 @@ function Contact() {
                     Full Name
                     <input
                       type="text"
+                      name="name"
+                      value={formData.name}
+                      onChange={handleChange}
                       placeholder="Enter your name"
                       required
                     />
@@ -120,6 +186,9 @@ function Contact() {
                     Email Address
                     <input
                       type="email"
+                      name="email"
+                      value={formData.email}
+                      onChange={handleChange}
                       placeholder="Enter your email"
                       required
                     />
@@ -129,6 +198,9 @@ function Contact() {
                     Mobile Number
                     <input
                       type="tel"
+                      name="phone"
+                      value={formData.phone}
+                      onChange={handleChange}
                       placeholder="Enter your mobile number"
                       pattern="[6-9][0-9]{9}"
                       title="Enter a valid 10-digit Indian mobile number"
@@ -138,8 +210,15 @@ function Contact() {
 
                   <label>
                     Subject
-                    <select required defaultValue="">
-                      <option value="" disabled>Select enquiry type</option>
+                    <select
+                      name="subject"
+                      value={formData.subject}
+                      onChange={handleChange}
+                      required
+                    >
+                      <option value="" disabled>
+                        Select enquiry type
+                      </option>
                       <option value="car-rental">Car Rental Enquiry</option>
                       <option value="booking">Booking Assistance</option>
                       <option value="pricing">Pricing Enquiry</option>
@@ -150,14 +229,26 @@ function Contact() {
                   <label>
                     Your Message
                     <textarea
+                      name="message"
+                      value={formData.message}
+                      onChange={handleChange}
                       placeholder="Write your message here..."
                       rows="5"
                       required
                     />
                   </label>
 
-                  <button type="submit" className="contact-submit">
-                    Submit Enquiry <Send size={17} />
+                  {error && (
+                    <p style={{ color: "red" }}>{error}</p>
+                  )}
+
+                  <button
+                    type="submit"
+                    className="contact-submit"
+                    disabled={loading}
+                  >
+                    {loading ? "Submitting..." : "Submit Enquiry"}
+                    {!loading && <Send size={17} />}
                   </button>
                 </form>
               </>
