@@ -1,0 +1,552 @@
+
+.booking-page {
+  max-width: 1150px;
+  margin: 0 auto;
+  padding: 35px 25px 70px;
+  color: #1a1a1a;
+}
+
+.booking-back {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+  font-size: 14px;
+  margin-bottom: 30px;
+}
+
+.booking-heading {
+  margin-bottom: 30px;
+}
+
+.booking-label {
+  color: #ff6b00;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.booking-heading h1 {
+  font-size: 40px;
+  margin: 10px 0;
+}
+
+.booking-heading h1 span {
+  color: #ff6b00;
+}
+
+.booking-heading p {
+  color: #777;
+}
+
+.booking-layout {
+  display: grid;
+  grid-template-columns: 1.4fr 0.8fr;
+  gap: 30px;
+  align-items: start;
+}
+
+.booking-form,
+.booking-summary,
+.booking-success {
+  background: #fff;
+  border: 1px solid #eee;
+  border-radius: 16px;
+  padding: 25px;
+}
+
+.booking-form h2 {
+  font-size: 19px;
+  margin: 8px 0 20px;
+}
+
+.booking-form h2:not(:first-child) {
+  margin-top: 28px;
+}
+
+.booking-form label {
+  display: block;
+  margin-bottom: 18px;
+}
+
+.booking-form label span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.booking-form input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  outline: none;
+  font: inherit;
+}
+
+.booking-form input:focus {
+  border-color: #ff6b00;
+}
+
+.booking-two-columns {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+}
+
+.booking-type-options {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.type-option {
+  padding: 13px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #fff;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.type-option.selected {
+  border: 2px solid #ff6b00;
+  color: #ff6b00;
+  background: #fff8f3;
+}
+
+.booking-submit {
+  width: 100%;
+  padding: 15px;
+  background: #ff6b00;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 700;
+  cursor: pointer;
+  margin-top: 12px;
+}
+
+.booking-submit:hover {
+  background: #e85f00;
+}
+
+.booking-summary {
+  position: sticky;
+  top: 20px;
+}
+
+.booking-summary img {
+  width: 100%;
+  height: 190px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.booking-summary h2 {
+  margin: 9px 0;
+  font-size: 22px;
+}
+
+.booking-summary > p {
+  color: #777;
+  font-size: 13px;
+  margin-bottom: 22px;
+}
+
+.summary-line {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 15px 0;
+  font-size: 13px;
+}
+
+.summary-line span {
+  color: #777;
+}
+
+.summary-line strong {
+  text-align: right;
+}
+
+.booking-summary hr,
+.success-summary hr {
+  border: 0;
+  border-top: 1px solid #eee;
+  margin: 18px 0;
+}
+
+.demo-notice {
+  background: #fff7f0;
+  color: #8b4b20 !important;
+  padding: 12px;
+  border-radius: 8px;
+  line-height: 1.6;
+  font-size: 12px !important;
+  margin-top: 20px;
+}
+
+.booking-success {
+  max-width: 600px;
+  margin: 35px auto;
+  text-align: center;
+}
+
+.success-icon {
+  width: 55px;
+  height: 55px;
+  margin: 0 auto 20px;
+  display: grid;
+  place-items: center;
+  background: #e8f7ed;
+  color: #20834a;
+  border-radius: 50%;
+  font-size: 28px;
+}
+
+.booking-success h1 {
+  font-size: 30px;
+  margin: 12px 0;
+}
+
+.success-summary {
+  margin-top: 25px;
+  padding: 18px;
+  border-radius: 10px;
+  background: #fafafa;
+  text-align: left;
+}
+
+.success-summary p {
+  font-size: 14px;
+  margin: 12px 0;
+}
+
+@media (max-width: 800px) {
+  .booking-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .booking-summary {
+    position: static;
+  }
+}
+
+@media (max-width: 500px) {
+  .booking-page {
+    padding: 25px 15px 50px;
+  }
+
+  .booking-heading h1 {
+    font-size: 32px;
+  }
+
+  .booking-form,
+  .booking-summary {
+    padding: 18px;
+  }
+
+  .booking-two-columns {
+    grid-template-columns: 1fr;
+    gap: 0;
+  }
+}
+
+
+.payment-card {
+  max-width: 620px;
+  margin: 25px auto;
+  padding: 30px;
+  border: 1px solid #eee;
+  border-radius: 16px;
+  background: #fff;
+}
+
+.payment-card h1 {
+  font-size: 34px;
+  margin: 12px 0;
+}
+
+.payment-card h1 span {
+  color: #ff6b00;
+}
+
+.payment-card > p {
+  color: #777;
+  font-size: 14px;
+}
+
+.payment-car {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin: 28px 0;
+  padding: 15px;
+  background: #fafafa;
+  border-radius: 10px;
+}
+
+.payment-car img {
+  width: 105px;
+  height: 75px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.payment-car h3 {
+  margin: 0 0 8px;
+  font-size: 17px;
+}
+
+.payment-car p {
+  margin: 0;
+  color: #777;
+  font-size: 13px;
+}
+
+.payment-breakdown {
+  padding: 20px;
+  border: 1px solid #eee;
+  border-radius: 10px;
+}
+
+.payment-breakdown div {
+  display: flex;
+  justify-content: space-between;
+  gap: 15px;
+  margin: 15px 0;
+  font-size: 14px;
+}
+
+.payment-breakdown div span {
+  color: #666;
+}
+
+.payment-breakdown div strong {
+  text-align: right;
+}
+
+.demo-payment-notice {
+  margin: 20px 0;
+  padding: 14px;
+  background: #fff7f0;
+  color: #98501e;
+  border-radius: 8px;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.payment-secure-note {
+  text-align: center;
+  font-size: 12px;
+  margin-top: 15px;
+}
+
+@media (max-width: 500px) {
+  .payment-card {
+    padding: 20px;
+  }
+
+  .payment-card h1 {
+    font-size: 27px;
+  }
+
+  .payment-breakdown div {
+    font-size: 12px;
+  }
+}
+
+
+.professional-receipt {
+  max-width: 650px;
+  margin: 25px auto;
+  padding: 35px;
+  text-align: center;
+  box-shadow: 0 8px 35px rgba(0, 0, 0, 0.04);
+}
+
+.receipt-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  margin-bottom: 25px;
+}
+
+.receipt-brand img {
+  width: 150px;
+  height: auto;
+  object-fit: contain;
+}
+
+.receipt-brand span {
+  color: #ff6b00;
+  font-size: 12px;
+  letter-spacing: 1px;
+}
+
+.receipt-subtitle {
+  color: #777;
+}
+
+.receipt-reference {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 25px 0;
+  padding: 18px;
+  border: 1px dashed #ff6b00;
+  border-radius: 10px;
+  background: #fffaf6;
+}
+
+.receipt-reference span {
+  color: #777;
+  font-size: 12px;
+}
+
+.receipt-reference strong {
+  color: #ff6b00;
+  font-size: 23px;
+  letter-spacing: 1px;
+}
+
+.professional-receipt .success-summary {
+  text-align: left;
+  padding: 22px;
+}
+
+.professional-receipt .success-summary h3 {
+  margin: 10px 0 17px;
+  font-size: 16px;
+}
+
+.receipt-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  margin-top: 20px;
+}
+
+.receipt-actions .booking-submit {
+  margin: 0;
+}
+
+.receipt-home-btn {
+  padding: 14px;
+  border: 1px solid #ff6b00;
+  border-radius: 8px;
+  background: white;
+  color: #ff6b00;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.receipt-footer {
+  margin-top: 25px;
+  color: #888;
+  font-size: 12px;
+}
+
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 10mm;
+  }
+
+  html,
+  body {
+    background: #fff !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .receipt-page {
+    width: 100%;
+    max-width: 100%;
+    margin: 0;
+    padding: 0;
+  }
+
+  .professional-receipt {
+    width: 100%;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 12px 20px;
+    border: none;
+    box-shadow: none;
+    font-size: 11px;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .receipt-brand {
+    margin-bottom: 10px;
+    gap: 2px;
+  }
+
+  .receipt-brand img {
+    width: 105px;
+  }
+
+  .success-icon {
+    width: 38px;
+    height: 38px;
+    margin-bottom: 10px;
+    font-size: 20px;
+  }
+
+  .professional-receipt h1 {
+    font-size: 24px;
+    margin: 7px 0;
+  }
+
+  .receipt-reference {
+    margin: 12px 0;
+    padding: 10px;
+  }
+
+  .professional-receipt .success-summary {
+    padding: 12px 16px;
+    margin-top: 12px;
+  }
+
+  .professional-receipt .success-summary h3 {
+    margin: 7px 0;
+    font-size: 13px;
+  }
+
+  .professional-receipt .success-summary p {
+    margin: 6px 0;
+    font-size: 11px;
+  }
+
+  .success-summary hr {
+    margin: 9px 0;
+  }
+
+  .demo-notice {
+    margin: 10px 0;
+    padding: 9px;
+    font-size: 10px !important;
+  }
+
+  .receipt-actions,
+  .booking-back {
+    display: none !important;
+  }
+
+  .receipt-footer {
+    margin-top: 10px;
+  }
+}
