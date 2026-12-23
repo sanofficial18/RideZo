@@ -413,7 +413,7 @@
 
 @media (max-width: 900px) {
   .hero {
-    grid-template-columns: 1fr;
+    grid-template-columns: 1fr 1fr;
     padding: 60px 6%;
   }
 
@@ -731,4 +731,54 @@
   background-size: cover;
   background-position: center;
   will-change: transform;
+}
+
+
+/* RideZo Hero - Desktop Layout */
+.hero {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr) !important;
+  align-items: center;
+  gap: 55px;
+  padding: 75px 7%;
+  min-height: 660px;
+}
+
+.hero-content {
+  width: 100%;
+  max-width: 600px;
+}
+
+.hero-visual {
+  width: 100%;
+  min-width: 0;
+  position: relative;
+  overflow: hidden;
+  border-radius: 12px;
+}
+
+.hero-image {
+  width: 100%;
+  min-height: 440px;
+  background-size: cover;
+  background-position: center;
+}
+
+/* Mobile Layout */
+@media (max-width: 900px) {
+  .hero {
+    grid-template-columns: 1fr !important;
+    padding: 55px 6%;
+    gap: 40px;
+  }
+
+  .hero-visual {
+    width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .hero-image {
+    min-height: 280px;
+  }
 }

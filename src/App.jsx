@@ -94,8 +94,6 @@ function Footer() {
   );
 }
 
-
-
 function Hero() {
   const heroRef = useRef(null);
   const imageRef = useRef(null);
@@ -104,8 +102,8 @@ function Hero() {
   useEffect(() => {
     const ctx = gsap.context(() => {
       gsap.to(imageRef.current, {
-        scale: 1.2,
-        x: 45,
+        scale: 1.12,
+        x: 25,
         ease: "none",
         scrollTrigger: {
           trigger: heroRef.current,
@@ -116,7 +114,7 @@ function Hero() {
       });
 
       gsap.to(contentRef.current, {
-        y: -100,
+        y: -60,
         opacity: 0,
         ease: "none",
         scrollTrigger: {
@@ -152,31 +150,29 @@ function Hero() {
           </p>
 
           <div className="hero-actions">
-            <a href="#cars" className="primary-btn">
+            <Link to="/cars" className="primary-btn">
               Book Your First Car
               <ArrowUpRight size={19} />
-            </a>
+            </Link>
 
-            <a href="#about" className="secondary-btn">
+            <Link to="/about" className="secondary-btn">
               Discover RideZo
-            </a>
+            </Link>
           </div>
 
           <div className="hero-features">
-            <div>
-              <ShieldCheck />
-              <span>Easy Booking</span>
-            </div>
+            <div><ShieldCheck /><span>Easy Booking</span></div>
+            <div><Clock3 /><span>Flexible Rentals</span></div>
+            <div><MapPin /><span>Travel Your Way</span></div>
+          </div>
+        </div>
 
-            <div>
-              <Clock3 />
-              <span>Flexible Rentals</span>
-            </div>
+        <div className="hero-visual">
+          <div className="hero-image" ref={imageRef}></div>
 
-            <div>
-              <MapPin />
-              <span>Travel Your Way</span>
-            </div>
+          <div className="image-caption">
+            <span>YOUR NEXT JOURNEY</span>
+            <strong>Starts with RideZo.</strong>
           </div>
         </div>
       </section>
