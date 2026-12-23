@@ -138,3 +138,59 @@
     grid-template-columns: 1fr;
   }
 }
+
+
+/* Vehicle specifications */
+
+.car-specifications {
+  margin-top: 28px;
+}
+
+.car-specifications h3 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 18px;
+}
+
+.car-features-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.car-feature-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 14px;
+  color: #333;
+}
+
+.car-feature-item svg {
+  color: #ff6b00;
+  flex-shrink: 0;
+}
+
+.car-suitable-section {
+  margin: 25px 0;
+  padding: 18px;
+  background: #fff5ed;
+  border-radius: 10px;
+}
+
+.car-suitable-section h3 {
+  margin: 0 0 10px;
+}
+
+.car-suitable-section p {
+  margin: 0;
+  color: #555;
+  line-height: 1.6;
+}
+
+@media (max-width: 600px) {
+  .car-features-grid {
+    grid-template-columns: 1fr;
+  }
+}

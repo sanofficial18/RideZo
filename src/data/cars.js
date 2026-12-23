@@ -7,7 +7,16 @@ export const cars = [
     seats: 5,
     driverPrice: 11,
     selfDrivePrice: 1199,
-    featured: false,
+    fuel: "Petrol",
+    transmission: "Manual",
+    features: [
+      "Air Conditioning",
+      "Power Steering",
+      "Power Windows",
+      "Central Locking",
+      "Compact Luggage Area"
+    ],
+    suitableFor: "City rides, local errands and short trips",
     image: "https://cdn-s3.autocarindia.com/legacy/cdni/mmv_images/colors/20250617123626_Maruti_Suzuki-WagonR_Solid_White[1].jpg?w=728&q=75&fm=auto",
   },
 
@@ -19,6 +28,16 @@ export const cars = [
     driverPrice: 12,
     selfDrivePrice: 1399,
     featured: true,
+    fuel: "Petrol",
+    transmission: "Manual",
+    features: [
+      "Air Conditioning",
+      "Power Steering",
+      "Audio System",
+      "Power Windows",
+      "Rear Parking Sensors"
+    ],
+    suitableFor: "Daily commuting and small-group city trips",
     image: "https://stimg.cardekho.com/images/carexteriorimages/630x420/Maruti/Swift/9226/1755777061785/front-left-side-47.jpg?tr=w-664",
   },
   {
@@ -29,6 +48,16 @@ export const cars = [
     driverPrice: 12,
     selfDrivePrice: 1299,
     featured: false,
+    fuel: "Petrol",
+    transmission: "Manual",
+    features: [
+      "Air Conditioning",
+      "Power Windows",
+      "Audio System",
+      "Parking Sensors",
+      "Folding Rear Seat"
+    ],
+    suitableFor: "Local travel, shopping and affordable short rentals",
     image: "https://imgd-ct.aeplcdn.com/664x374/n/cw/ec/219992/next-gen-tiago-right-front-three-quarter-2.png?isig=0&q=80",
   },
   {
@@ -39,6 +68,16 @@ export const cars = [
     driverPrice: 12,
     selfDrivePrice: 1399,
     featured: false,
+    fuel: "Petrol",
+    transmission: "Manual",
+    features: [
+      "Air Conditioning",
+      "Power Steering",
+      "USB Charging",
+      "Infotainment System",
+      "Rear Parking Sensors"
+    ],
+    suitableFor: "Urban commuting, couples and small families",
     image: "https://asset.carwyapar.com/Car%20Images/Hyundai/i10%20Nios/i10%20Nios%201.webp",
   },
   {
@@ -49,6 +88,16 @@ export const cars = [
     driverPrice: 13,
     selfDrivePrice: 1599,
     featured: false,
+    fuel: "Petrol",
+    transmission: "Manual",
+    features: [
+      "Air Conditioning",
+      "Power Windows",
+      "Infotainment System",
+      "Bluetooth Connectivity",
+      "Rear Parking Sensors"
+    ],
+    suitableFor: "City rides, airport transfers and small family outings",
     image: "https://imgd.aeplcdn.com/272x153/n/cw/ec/221126/baleno-exterior-right-front-three-quarter-59.png?isig=0&q=80",
   },
   {
@@ -59,6 +108,16 @@ export const cars = [
     driverPrice: 13,
     selfDrivePrice: 1499,
     featured: true,
+    fuel: "Petrol",
+    transmission: "Manual",
+    features: [
+      "Air Conditioning",
+      "Separate Luggage Boot",
+      "Power Windows",
+      "Music System",
+      "Rear Parking Sensors"
+    ],
+    suitableFor: "Airport transfers, business rides and outstation journeys",
     image: "https://imgd.aeplcdn.com/664x374/n/cqtvk9b_1794595.jpg?q=80",
   },
   {
@@ -69,6 +128,16 @@ export const cars = [
     driverPrice: 13,
     selfDrivePrice: 1499,
     featured: false,
+    fuel: "Petrol",
+    transmission: "Manual",
+    features: [
+      "Air Conditioning",
+      "Separate Luggage Boot",
+      "USB Charging",
+      "Power Windows",
+      "Parking Sensors"
+    ],
+    suitableFor: "Office travel, city pickups and short outstation rides",
     image: "https://imgd-ct.aeplcdn.com/1056x660/n/cw/ec/139133/aura-exterior-right-front-three-quarter-9.png?isig=0&q=80",
   },
   {
@@ -79,7 +148,17 @@ export const cars = [
     driverPrice: 16,
     selfDrivePrice: 2499,
     featured: false,
-    image: "https://imgd-ct.aeplcdn.com/664x415/n/cw/ec/219846/city-exterior-right-front-three-quarter-140.png?isig=0&q=80",
+    fuel: "Petrol",
+    transmission: "Manual",
+    features: [
+      "Air Conditioning",
+      "Rear-Seat Comfort",
+      "Separate Luggage Boot",
+      "Infotainment System",
+      "Cruise Control"
+    ],
+    suitableFor: "Business travel, premium airport transfers and highway trips",
+    mage: "https://imgd-ct.aeplcdn.com/664x415/n/cw/ec/219846/city-exterior-right-front-three-quarter-140.png?isig=0&q=80",
   },
   {
     id: 9,
@@ -89,6 +168,16 @@ export const cars = [
     driverPrice: 15,
     selfDrivePrice: 1999,
     featured: false,
+    fuel: "Petrol",
+    transmission: "Manual",
+    features: [
+      "Air Conditioning",
+      "Raised Seating Position",
+      "Infotainment System",
+      "Parking Sensors",
+      "Folding Rear Seat"
+    ],
+    suitableFor: "Weekend outings, mixed city-highway trips and families",
     image: "https://stimg.cardekho.com/images/decision-gallery/tata-nexon/1795420351394/01-top01-front-three-quarter-view.jpg?tr=w-664",
   },
   {
@@ -99,6 +188,16 @@ export const cars = [
     driverPrice: 17,
     selfDrivePrice: 2499,
     featured: true,
+    fuel: "Petrol",
+    transmission: "Manual",
+    features: [
+      "Air Conditioning",
+      "Rear AC Vents",
+      "Infotainment System",
+      "USB Charging",
+      "Rear Parking Assistance"
+    ],
+    suitableFor: "Family tours, longer highway drives and premium city rides",
     image: "https://static-cdn.cars24.com/prod/new-car-cms/Hyundai/Creta-2024/2024/04/01/b1bc57c1-659d-4010-a8bc-5e709af7bc55-Hyundai_Creta-2024_Atlas-White.png?w=725&dpr=2&optimize=low&format=auto&quality=50",
   },
   {
@@ -109,6 +208,16 @@ export const cars = [
     driverPrice: 18,
     selfDrivePrice: 2699,
     featured: false,
+    fuel: "Petrol",
+    transmission: "Manual",
+    features: [
+      "Air Conditioning",
+      "Rear AC Vents",
+      "Infotainment System",
+      "USB Charging",
+      "Parking Assistance"
+    ],
+    suitableFor: "Family holidays and comfortable longer-distance travel",
     image: "https://static-cdn.team-bhp.com/prod/new-car-cms/Land-Rover/2024/04/02/b14196c2-0ff4-4953-9855-90b34e689d0a-97bffe9b-709b-404a-a484-fb19954574e8-Land-Rover_Range-Rover-Evoque_Feature-Image.png",
   },
   {
@@ -119,6 +228,16 @@ export const cars = [
     driverPrice: 17,
     selfDrivePrice: 2299,
     featured: true,
+    fuel: "Petrol",
+    transmission: "Manual",
+    features: [
+      "Three-Row Seating",
+      "Rear AC Vents",
+      "Flexible Folding Seats",
+      "USB Charging",
+      "Audio System"
+    ],
+    suitableFor: "Family functions, group tours and airport transfers",
     image: "https://imgd.aeplcdn.com/642x361/n/cw/ec/181539/maruti-suzuki-ertiga-left-front-three-quarter0.jpeg?isig=0&q=80",
   },
   {
@@ -129,6 +248,16 @@ export const cars = [
     driverPrice: 19,
     selfDrivePrice: 2799,
     featured: false,
+    fuel: "Petrol",
+    transmission: "Manual",
+    features: [
+      "Three-Row Seating",
+      "Rear Ventilation",
+      "Folding Seats",
+      "USB Charging",
+      "Infotainment System"
+    ],
+    suitableFor: "Family holidays, group outings and outstation travel",
     image: "https://imgd-ct.aeplcdn.com/664x415/n/cw/ec/174325/carens-exterior-right-front-three-quarter-9.png?isig=0&q=80",
   },
   {
@@ -139,6 +268,16 @@ export const cars = [
     driverPrice: 22,
     selfDrivePrice: 3499,
     featured: true,
+    fuel: "Diesel",
+    transmission: "Manual",
+    features: [
+      "Three-Row Seating",
+      "Rear Air Conditioning",
+      "Flexible Seats",
+      "Infotainment System",
+      "Comfortable Cabin"
+    ],
+    suitableFor: "Long-distance group trips, executive transfers and family tours",
     image: "https://cdn-s3.autocarindia.com/Toyota/innova-crysta/New_Innova_Crysta.png?w=728&q=75&fm=auto",
   },
   {
@@ -149,6 +288,16 @@ export const cars = [
     driverPrice: 30,
     selfDrivePrice: 5999,
     featured: true,
+    fuel: "Diesel",
+    transmission: "Manual",
+    features: [
+      "Three-Row Seating",
+      "Rear Air Conditioning",
+      "Infotainment System",
+      "Raised Seating Position",
+      "Flexible Rear Seats"
+    ],
+    suitableFor: "Premium transfers, luxury family trips and longer highway journeys",
     image: "https://asset.autocarindia.com/static/car-images/toyota/fortuner/toyota-fortuner-front-right-three-quarter.jpg?w=728&q=75&fm=auto",
   },
 ];
